@@ -27,7 +27,7 @@ Started: December 2026 · Author: Amir Uktamov (Tashkent, Uzbekistan)
 | Montreal | NOR | 287 → 95 | 113 | 2.28 | 2.9 | 4.3 |
 | Baku | VER | 305 → 118 | 119 | 2.24 | 2.6 | 3.9 |
 | Suzuka | NOR | 271 → 118 | 91 | 1.84 | 2.5 | 3.2 |
-| Monza | VER | *(to be added)* | | | | |
+| Monza | VER | 326 → 101 | 145 | 2.72 | 2.6 | 4.1 |
 
 **Comparison:** an F1 car loses about 180 km/h in roughly 100 m. A typical road car needs about **91 m just to stop from 100 km/h on a dry road**, and about **120 m on a wet road** (including 1.5 s driver reaction time).
 
